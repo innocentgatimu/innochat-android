@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/chatFragment">
+
+    <!-- Main Features -->
+    <fragment
+        android:id="@+id/chatFragment"
+        android:name="com.yourapplication.fragments.ChatFragment"
+        android:label="Chat"
+        tools:layout="@layout/fragment_chat">
+        <action
+            android:id="@+id/action_chat_to_chatSettings"
+            app:destination="@id/chatSettingsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/groupFragment"
+        android:name="com.yourapplication.fragments.GroupFragment"
+        android:label="Groups"
+        tools:layout="@layout/fragment_group">
+        <action
+            android:id="@+id/action_group_to_groupSettings"
+            app:destination="@id/groupSettingsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/dailyDropFragment"
+        android:name="com.yourapplication.fragments.DailyDropFragment"
+        android:label="Daily Drop"
+        tools:layout="@layout/fragment_daily_drop">
+        <action
+            android:id="@+id/action_dailyDrop_to_dailyDropSettings"
+            app:destination="@id/dailyDropSettingsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/societiesFragment"
+        android:name="com.yourapplication.fragments.SocietiesFragment"
+        android:label="Societies"
+        tools:layout="@layout/fragment_societies">
+        <action
+            android:id="@+id/action_societies_to_societiesSettings"
+            app:destination="@id/societiesSettingsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.yourapplication.fragments.ProfileFragment"
+        android:label="Profile"
+        tools:layout="@layout/fragment_profile">
+        <action
+            android:id="@+id/action_profile_to_settings"
+            app:destination="@id/settingsFragment" />
+    </fragment>
+
+    <!-- Settings Fragments -->
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.yourapplication.fragments.SettingsFragment"
+        android:label="Settings"
+        tools:layout="@layout/fragment_settings">
+        <action
+            android:id="@+id/action_settings_to_accountSettings"
+            app:destination="@id/accountSettingsFragment" />
+        <action
+            android:id="@+id/action_settings_to_mediaSettings"
+            app:destination="@id/mediaSettingsFragment" />
+        <action
+            android:id="@+id/action_settings_to_chatSettings"
+            app:destination="@id/chatSettingsFragment" />
+        <action
+            android:id="@+id/action_settings_to_groupSettings"
+            app:destination="@id/groupSettingsFragment" />
+        <action
+            android:id="@+id/action_settings_to_societiesSettings"
+            app:destination="@id/societiesSettingsFragment" />
+        <action
+            android:id="@+id/action_settings_to_dailyDropSettings"
+            app:destination="@id/dailyDropSettingsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/accountSettingsFragment"
+        android:name="com.yourapplication.fragments.AccountSettingsFragment"
+        android:label="Account Settings"
+        tools:layout="@layout/fragment_account_settings" />
+
+    <fragment
+        android:id="@+id/mediaSettingsFragment"
+        android:name="com.yourapplication.fragments.MediaSettingsFragment"
+        android:label="Media Settings"
+        tools:layout="@layout/fragment_media_settings" />
+
+    <fragment
+        android:id="@+id/chatSettingsFragment"
+        android:name="com.yourapplication.fragments.ChatSettingsFragment"
+        android:label="Chat Settings"
+        tools:layout="@layout/fragment_chat_settings" />
+
+    <fragment
+        android:id="@+id/groupSettingsFragment"
+        android:name="com.yourapplication.fragments.GroupSettingsFragment"
+        android:label="Group Settings"
+        tools:layout="@layout/fragment_group_settings" />
+
+    <fragment
+        android:id="@+id/societiesSettingsFragment"
+        android:name="com.yourapplication.fragments.SocietiesSettingsFragment"
+        android:label="Societies Settings"
+        tools:layout="@layout/fragment_societies_settings" />
+
+    <fragment
+        android:id="@+id/dailyDropSettingsFragment"
+        android:name="com.yourapplication.fragments.DailyDropSettingsFragment"
+        android:label="Daily Drop Settings"
+        tools:layout="@layout/fragment_daily_drop_settings" />
+
+    <!-- Authentication related destinations -->
+    <activity
+        android:id="@+id/loginActivity"
+        android:name="com.yourapplication.LoginActivity"
+        android:label="Login" />
+
+    <activity
+        android:id="@+id/userRegistrationActivity"
+        android:name="com.yourapplication.UserRegistrationActivity"
+        android:label="Register" />
+</navigation>
